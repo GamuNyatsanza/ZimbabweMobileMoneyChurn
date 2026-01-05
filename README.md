@@ -30,7 +30,7 @@ Getting Started
 
 Clone the repo:
 
-git clone https://github.com/yourusername/zim-mobile-churn.git
+git clone https://github.com/GamuNyatsanza/ZimbabweMobileMoneyPredictionChurn.git
 cd zim-mobile-churn
 
 
